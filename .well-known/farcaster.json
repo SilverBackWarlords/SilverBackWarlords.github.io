@@ -1,0 +1,17 @@
+{
+  "accountAssociation": {
+    "header": "REPLACE_AFTER_SIGNING",
+    "payload": "REPLACE_AFTER_SIGNING",
+    "signature": "REPLACE_AFTER_SIGNING"
+  },
+  "frame": {
+    "version": "1",
+    "name": "RCS Digital Shop",
+    "iconUrl": "https://YOUR_GITHUB_USERNAME.github.io/icon.png",
+    "homeUrl": "https://YOUR_GITHUB_USERNAME.github.io/",
+    "splashBackgroundColor": "#070b14",
+    "subtitle": "6 Zero-Dependency Builder Kits",
+    "description": "Web3, Base L2, Farcaster Mini App, and automation kits from RCS Digital.",
+    "primaryCategory": "shopping"
+  }
+}
