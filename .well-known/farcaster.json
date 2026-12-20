@@ -1,8 +1,8 @@
 {
   "accountAssociation": {
-    "header": "REPLACE_AFTER_SIGNING",
-    "payload": "REPLACE_AFTER_SIGNING",
-    "signature": "REPLACE_AFTER_SIGNING"
+    "header": "eyJmaWQiOjMzNDIzMjUsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHhDRUJEZjk2ZjZCNjY3NzNmMmE4NWRCYjZBYzFhYThjMTkyN2I4MmVGIn0",
+    "payload": "eyJkb21haW4iOiJzaWx2ZXJiYWNrd2FybG9yZHMuZ2l0aHViLmlvIn0",
+    "signature": "w1ZAmR7RDwbGtSTeLzWxsGV5Ba/v/NMkdhoH37f6WR0CkfX8Z1qi/OJX9lowO3tVxjsDhcYdX4BiNThlWGVfwRw="
   },
   "frame": {
     "version": "1",
