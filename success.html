@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Completing Order...</title>
+</head>
+<body>
+  <main id="status">Completing your PayPal order...</main>
+  <script>
+    (async () => {
+      const params = new URLSearchParams(window.location.search);
+      const orderID = params.get('token');
+      const statusEl = document.getElementById('status');
+
+      if (!orderID) {
+        statusEl.textContent = 'Missing PayPal order token in redirect URL.';
+        return;
+      }
+
+      try {
+        const res = await fetch('/api/capture-paypal-order', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            orderID,
+            shippingDetails: {
+              name: 'Test Buyer',
+              address1: '123 Main St',
+              city: 'Detroit',
+              state: 'MI',
+              country: 'US',
+              zip: '48201'
+            }
+          })
+        });
+        const data = await res.json();
+        statusEl.textContent = res.ok
+          ? `Order captured! Order ID: ${data.orderId || orderID}`
+          : `Capture failed: ${data.error || 'Unknown error'}`;
+      } catch (err) {
+        statusEl.textContent = `Network error capturing order: ${err.message}`;
+      }
+    })();
+  </script>
+</body>
+</html>
