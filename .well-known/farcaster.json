@@ -7,11 +7,14 @@
   "frame": {
     "version": "1",
     "name": "RCS Digital Shop",
-    "iconUrl": "https://SilverBackWarlords.github.io/icon.png",
-    "homeUrl": "https://SilverBackWarlords.github.io/",
+    "iconUrl": "https://silverbackwarlords.github.io/icon.png",
+    "homeUrl": "https://silverbackwarlords.github.io/",
+    "imageUrl": "https://silverbackwarlords.github.io/merch/farcaster-embed.png",
+    "buttonTitle": "Open Shop",
+    "splashImageUrl": "https://silverbackwarlords.github.io/splash.png",
     "splashBackgroundColor": "#070b14",
-    "subtitle": "6 Zero-Dependency Builder Kits",
-    "description": "Web3, Base L2, Farcaster Mini App, and automation kits from RCS Digital.",
+    "subtitle": "Merch, Digital Kits & Midday Cipher",
+    "description": "Shop Printful merch, 6 zero-dependency Web3 builder kits, and play the daily Midday Cipher Quest.",
     "primaryCategory": "shopping"
   }
 }
