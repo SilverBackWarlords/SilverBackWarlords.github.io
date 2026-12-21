@@ -3,7 +3,7 @@
 > Autonomous Web3 Social Connect and RWA Tokenization platform on Base L2, with a Farcaster Mini App and a Printful merchandise store.
 
 ## Pages
-- [Sovereign Engine Terminal](https://web3-social-connect.web.app/): Main app, including the merchandise tab and Base L2 tools.
-- [Terms of Service](https://web3-social-connect.web.app/terms.html): Terms for using the app and store.
-- [Privacy Policy](https://web3-social-connect.web.app/privacy.html): How user data is handled.
-- [Refund Policy](https://web3-social-connect.web.app/refund.html): Refund and returns terms.
+- [Sovereign Engine Terminal](https://silverbackwarlords.github.io/): Main app, including the merchandise tab and Base L2 tools.
+- [Terms of Service](https://silverbackwarlords.github.io/terms.html): Terms for using the app and store.
+- [Privacy Policy](https://silverbackwarlords.github.io/privacy.html): How user data is handled.
+- [Refund Policy](https://silverbackwarlords.github.io/refund.html): Refund and returns terms.
