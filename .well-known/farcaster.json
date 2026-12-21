@@ -1,20 +1,19 @@
 {
   "accountAssociation": {
     "header": "eyJmaWQiOjMzNDIzMjUsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHhDRUJEZjk2ZjZCNjY3NzNmMmE4NWRCYjZBYzFhYThjMTkyN2I4MmVGIn0",
-    "payload": "eyJkb21haW4iOiJzaWx2ZXJiYWNrd2FybG9yZHMuZ2l0aHViLmlvIn0",
-    "signature": "w1ZAmR7RDwbGtSTeLzWxsGV5Ba/v/NMkdhoH37f6WR0CkfX8Z1qi/OJX9lowO3tVxjsDhcYdX4BiNThlWGVfwRw="
+    "payload": "eyJkb21haW4iOiJ3ZWIzLXNvY2lhbC1jb25uZWN0LndlYi5hcHAifQ",
+    "signature": "OpTdtNZA4NISKdy3xtjpOGly8mIm5Bspzi45wwh8Gw9hwY8q26+oTDTd/dKI54h2SX3IJb4DXtZheT5WyY/CPhw="
   },
-  "frame": {
+  "miniapp": {
     "version": "1",
-    "name": "RCS Digital Shop",
+    "name": "Gemini DApp Companion",
     "iconUrl": "https://silverbackwarlords.github.io/icon.png",
     "homeUrl": "https://silverbackwarlords.github.io/",
-    "imageUrl": "https://silverbackwarlords.github.io/merch/farcaster-embed.png",
-    "buttonTitle": "Open Shop",
-    "splashImageUrl": "https://silverbackwarlords.github.io/splash.png",
-    "splashBackgroundColor": "#070b14",
-    "subtitle": "Merch, Kits, Midday Cipher",
-    "description": "Shop Printful merch, 6 zero-dependency Web3 builder kits, and play the daily Midday Cipher Quest.",
-    "primaryCategory": "shopping"
+    "splashImageUrl": "https://silverbackwarlords.github.io/icon.png",
+    "splashBackgroundColor": "#06080d",
+    "subtitle": "Base Quests, Drops and Flexes",
+    "description": "Play Midday Cipher Quest, sync your fleet, and shop Sovereign Hub on Base L2.",
+    "primaryCategory": "games",
+    "webhookUrl": "https://web3-social-connect.onrender.com/api/farcaster/webhook"
   }
 }

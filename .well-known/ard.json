@@ -1,0 +1,44 @@
+{
+  "ard_version": "0.91",
+  "name": "Gemini DApp Companion",
+  "description": "Community hub, social companion app, and merchandise storefront operated by RCS Distribution and Retail, LLC.",
+  "url": "https://silverbackwarlords.github.io/",
+  "entries": [
+    {
+      "identifier": "urn:air:silverbackwarlords.github.io:app:gemini-dapp-companion",
+      "displayName": "Gemini DApp Companion",
+      "type": "application/json",
+      "url": "https://silverbackwarlords.github.io/",
+      "description": "Community platform, Base social companion app, and storefront for RCS Distribution and Retail, LLC.",
+      "representativeQueries": [
+        "Join Gemini DApp Companion community",
+        "Gemini DApp Companion Base social app",
+        "RCS Distribution and Retail storefront"
+      ]
+    },
+    {
+      "identifier": "urn:air:silverbackwarlords.github.io:catalog:merch-snapshot",
+      "displayName": "Merchandise Catalog Snapshot",
+      "type": "application/json",
+      "url": "https://silverbackwarlords.github.io/merch-snapshot.json",
+      "description": "Static JSON snapshot of current merchandise items, pricing, and SKUs.",
+      "representativeQueries": [
+        "Browse sovereign merchandise catalog",
+        "Check apparel and drinkware prices",
+        "Get merchandise catalog snapshot"
+      ]
+    },
+    {
+      "identifier": "urn:air:web3-social-connect.onrender.com:api:merch-products",
+      "displayName": "Live Merchandise Products API",
+      "type": "application/json",
+      "url": "https://web3-social-connect.onrender.com/api/merch/products",
+      "description": "Live API endpoint returning current product availability and catalog data.",
+      "representativeQueries": [
+        "Fetch live merchandise products",
+        "Check product availability and SKUs",
+        "Query store product API"
+      ]
+    }
+  ]
+}
